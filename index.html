@@ -252,6 +252,30 @@
                 </div>
             </div>
 
+            <!-- 8. The Castle of Magic -->
+            <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 overflow-hidden flex flex-col transition-all hover:shadow-md">
+                <div class="relative h-48 bg-emerald-50 dark:bg-emerald-950/40 flex items-center justify-center overflow-hidden group">
+                    <input type="file" id="inputFotoRpg" accept=".png, .jpg, .jpeg" class="hidden">
+                    <i id="iconeRpg" class="fa-solid fa-hat-wizard text-4xl text-emerald-500 dark:text-emerald-400"></i>
+                    <img id="previewRpg" class="w-full h-full object-cover hidden" alt="The Castle of Magic">
+                    <button type="button" id="btnMudarFotoRpg" class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity text-white text-xs font-medium cursor-pointer">
+                        <span class="bg-emerald-600 px-3 py-1.5 rounded-lg shadow-md flex items-center gap-1.5">
+                            <i class="fa-solid fa-camera"></i> Alterar Capa
+                        </span>
+                    </button>
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">RPG / Aventura</span>
+                        <h3 class="text-lg font-bold text-gray-800 dark:text-gray-100 mt-1">The Castle of Magic</h3>
+                        <p class="text-sm text-gray-600 dark:text-gray-400 mt-1 mb-4">Explore cenários mágicos, controle seu personagem animado e desvende os segredos do castelo.</p>
+                    </div>
+                    <a href="rpg-aventura.html" class="w-full py-2.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-medium rounded-xl text-sm transition-colors text-center shadow-sm">
+                        Jogar Agora <i class="fa-solid fa-play ml-1"></i>
+                    </a>
+                </div>
+            </div>
+
         </div>
 
     </main>
@@ -341,7 +365,7 @@
                 });
             }
 
-            // Ativando a troca de capa para todos os 7 jogos
+            // Ativando a troca de capa para todos os 8 jogos
             configurarTrocaCapa('btnMudarFotoSpaceInvaders', 'inputFotoSpaceInvaders', 'previewSpaceInvaders', 'iconeSpaceInvaders', 'fotoSpaceInvaders');
             configurarTrocaCapa('btnMudarFotoSuperMario', 'inputFotoSuperMario', 'previewSuperMario', 'iconeSuperMario', 'fotoSuperMario');
             configurarTrocaCapa('btnMudarFotoFlappyBird', 'inputFotoFlappyBird', 'previewFlappyBird', 'iconeFlappyBird', 'fotoFlappyBird');
@@ -349,6 +373,7 @@
             configurarTrocaCapa('btnMudarFotoTetris', 'inputFotoTetris', 'previewTetris', 'iconeTetris', 'fotoTetris');
             configurarTrocaCapa('btnMudarFotoSnake', 'inputFotoSnake', 'previewSnake', 'iconeSnake', 'fotoSnake');
             configurarTrocaCapa('btnMudarFotoPong', 'inputFotoPong', 'previewPong', 'iconePong', 'fotoPong');
+            configurarTrocaCapa('btnMudarFotoRpg', 'inputFotoRpg', 'previewRpg', 'iconeRpg', 'fotoRpg');
         });
     </script>
 </body>
